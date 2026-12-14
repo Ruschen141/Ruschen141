@@ -18,12 +18,12 @@ Open to full-time, part-time, hybrid and long-term internship roles in embedded 
 |---|---|
 | [bms-active-cell-balancing](https://github.com/Ruschen141/bms-active-cell-balancing) | Capstone: active cell balancing for a 48 V 13S mobile-robot pack. MATLAB average-current model of 8 balancing topologies, EKF SoC / SoH estimation, LTC3300 flyback stage design, LTspice batch automation |
 | [pv-bess-grid-services](https://github.com/Ruschen141/pv-bess-grid-services) | PV plant + battery storage: LP dispatch on EPİAŞ market prices, frequency reserve (PFK/SFK) revenue, NPV, Simulink load–frequency model, 10 weather years |
+| [otfs-ofdm-leo-uav](https://github.com/Ruschen141/otfs-ofdm-leo-uav) | TÜBİTAK 2242 (with Şule Betül Budak): OTFS vs OFDM for UAV–LEO satellite links in MATLAB. EVA + ITU-R P.618 channel, message-passing detection, Wyner secrecy capacity, barrage jamming |
 | [buck-boost-24v-simscape](https://github.com/Ruschen141/buck-boost-24v-simscape) | 12–36 V → 24 V, 100 kHz buck-boost converter in Simscape Electrical with input LC filter, RC snubber and common-mode choke |
 
 #### Other work
 
 - **HARVIS** — embedded systems of an autonomous greenhouse harvesting robot (company project, source code is not public)
-- **TÜBİTAK 2242** — MATLAB simulation comparing OTFS and OFDM for UAV-to-LEO satellite links: Doppler, EVA multipath channel, wiretap secrecy capacity, barrage jamming (3-person team project; code not public while under evaluation)
 - **TEKNOFEST 2026 Quantum Technologies Competition** (software category, team Vorteks) — optimisation and resource allocation with QUBO formulations
 
 #### Tools
